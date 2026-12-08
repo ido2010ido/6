@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<ItemGroup Label="ProjectConfigurations">
+<ProjectConfiguration Include="Basic|x64"><Configuration>Basic</Configuration><Platform>x64</Platform></ProjectConfiguration>
+<ProjectConfiguration Include="Exceptions|x64"><Configuration>Exceptions</Configuration><Platform>x64</Platform></ProjectConfiguration>
+</ItemGroup>
+<PropertyGroup Label="Globals"><ProjectGuid>{1979116A-56C7-4F28-A078-1A63EB1E9924}</ProjectGuid><Keyword>Win32Proj</Keyword><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Basic|x64'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><PlatformToolset>v143</PlatformToolset></PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Exceptions|x64'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><PlatformToolset>v143</PlatformToolset></PropertyGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+<ItemDefinitionGroup><ClCompile><WarningLevel>Level3</WarningLevel><ExceptionHandling>Sync</ExceptionHandling><AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions></ClCompile><Link><SubSystem>Console</SubSystem></Link></ItemDefinitionGroup>
+<ItemGroup>
+<ClCompile Include="Circle.cpp" />
+<ClCompile Include="Hexagon.cpp" />
+<ClCompile Include="MathUtils.cpp" />
+<ClCompile Include="Parallelogram.cpp" />
+<ClCompile Include="Pentagon.cpp" />
+<ClCompile Include="Quadrilateral.cpp" />
+<ClCompile Include="Rectangle.cpp" />
+<ClCompile Include="Shape.cpp" />
+<ClCompile Include="main.cpp" />
+</ItemGroup>
+<ItemGroup>
+<ClInclude Include="Circle.h" />
+<ClInclude Include="Hexagon.h" />
+<ClInclude Include="InputException.h" />
+<ClInclude Include="MathUtils.h" />
+<ClInclude Include="Parallelogram.h" />
+<ClInclude Include="Pentagon.h" />
+<ClInclude Include="Quadrilateral.h" />
+<ClInclude Include="Rectangle.h" />
+<ClInclude Include="Shape.h" />
+<ClInclude Include="ShapeException.h" />
+</ItemGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

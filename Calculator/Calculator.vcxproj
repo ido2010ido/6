@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<ItemGroup Label="ProjectConfigurations">
+<ProjectConfiguration Include="Basic|x64"><Configuration>Basic</Configuration><Platform>x64</Platform></ProjectConfiguration>
+<ProjectConfiguration Include="Exceptions|x64"><Configuration>Exceptions</Configuration><Platform>x64</Platform></ProjectConfiguration>
+</ItemGroup>
+<PropertyGroup Label="Globals"><ProjectGuid>{D2406037-71FD-49C0-B9A8-0E62D732BB76}</ProjectGuid><Keyword>Win32Proj</Keyword><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Basic|x64'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><PlatformToolset>v143</PlatformToolset></PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Exceptions|x64'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><PlatformToolset>v143</PlatformToolset></PropertyGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+<ItemDefinitionGroup><ClCompile><WarningLevel>Level3</WarningLevel><ExceptionHandling>Sync</ExceptionHandling><AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions></ClCompile><Link><SubSystem>Console</SubSystem></Link></ItemDefinitionGroup>
+<ItemGroup>
+<ClCompile Include="basic_calc.cpp"><ExcludedFromBuild Condition="'$(Configuration)'=='Exceptions'">true</ExcludedFromBuild></ClCompile>
+<ClCompile Include="excep_calc.cpp"><ExcludedFromBuild Condition="'$(Configuration)'=='Basic'">true</ExcludedFromBuild></ClCompile>
+</ItemGroup>
+<ItemGroup>
+</ItemGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
