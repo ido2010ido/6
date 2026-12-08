@@ -1,0 +1,9 @@
+.vs/
+x64/
+Debug/
+Release/
+Basic/
+Exceptions/
+*.user
+*.exe
+*.obj
